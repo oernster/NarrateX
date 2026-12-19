@@ -22,6 +22,7 @@ _CREDITS = (
     "Kokoro TTS - Apache-2.0",
     "misaki (grapheme-to-phoneme) - Apache-2.0",
     "eSpeak NG (via espeakng-loader) - GPL-3.0",
+    "phonemizer (phonemizer-fork) - GPL-3.0-or-later",
     "PyTorch - BSD-3-Clause",
     "Transformers and Hugging Face Hub - Apache-2.0",
     "spaCy and en_core_web_sm - MIT",
@@ -33,6 +34,7 @@ _CREDITS = (
     "sounddevice (PortAudio backend) - MIT",
     "soundfile (bundles libsndfile, LGPL-2.1) - BSD-3-Clause",
     "platformdirs - MIT",
+    "tqdm - MPL-2.0 and MIT",
     "PyInstaller - GPL-2.0 with bootloader exception (packaging)",
     "pytest, pytest-cov, black, flake8, ruff - MIT (development)",
 )
