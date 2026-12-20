@@ -112,8 +112,8 @@ Every frame is a direct reduction of the master rather than a resize of a resize
 keeps the 16 and 24 pixel sizes legible.
 
 Enforced by [`tests/structural/test_icons_match_master.py`](tests/structural/test_icons_match_master.py),
-which compares the whole set against a fresh render. `python generate_icons.py --check` performs
-the same comparison without writing.
+which compares the decoded pixels of the whole set against a fresh render. `python generate_icons.py --check`
+performs the same comparison without writing.
 
 ## 7) No emoji in the interface
 

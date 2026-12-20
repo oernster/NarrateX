@@ -66,13 +66,26 @@
             of the books you already own and mathematics shown and spoken. Alongside that came a
             window drawn in pictures with a Guide behind its Help button, an update check, every
             voice on your machine before you start reading and a saved place that follows the book
-            rather than its filename. The newest release also makes every download smaller.</p>
+            rather than its filename. The latest releases also make every download smaller and the
+            Linux edition quicker to start.</p>
     </div>
 
     <div class="changelog">
 
         <div class="cl-entry">
-            <div class="ver-tag">v<!--VERSION-->5.4.0<!--/VERSION--></div>
+            <div class="ver-tag">v<!--VERSION-->5.4.1<!--/VERSION--></div>
+            <h3>Narration on Linux again; every dash a pause</h3>
+            <ul>
+                <li>The Linux Flatpak of the last release could not narrate: shrinking the download had also removed a small piece of numpy the voice engine needs. It is back</li>
+                <li>The Flatpak starts faster: its Python files ship already compiled, so a launch no longer recompiles everything first</li>
+                <li>A hyphen between spaces was silent; it is now heard as a pause, like an en or em dash. Invisible characters are dropped and a web address is no longer spelled out from its "https"</li>
+                <li>An EPUB whose contents page is written in an unusual but valid form is now read from that page rather than from the older table it fell back to</li>
+                <li>Help &gt; About now also credits phonemizer and tqdm, two of the open-source libraries NarrateX ships</li>
+            </ul>
+        </div>
+
+        <div class="cl-entry">
+            <div class="ver-tag">v5.4.0</div>
             <h3>Mathematics shown and spoken; smaller downloads</h3>
             <ul>
                 <li>A formula in a PDF or an EPUB comes back as a formula rather than as scattered letters, keeping its subscripts, superscripts, limits and fractions</li>
@@ -104,9 +117,7 @@
                 <li>Once the voice model is downloaded, reading makes no network call at all. The daily update check is the one request that remains</li>
                 <li>The setup program accepted its --keep-user-data option then ignored it. The option now reaches the uninstall; the confirmation says plainly whether your bookmarks and shelf will be deleted or kept</li>
                 <li>A failing Stop now says "Playback failed (see log)" in the status line, as Play and Pause already did</li>
-                <li>The features have a page of their own on this site; every footer links to the rest of my work. The site also states more exactly what NarrateX does</li>
-                <li>A new document, DECISIONS-TRADEOFFS.md, sets out the choices NarrateX rests on and what each one costs</li>
-            </ul>
+                <li>The features have a page of their own on this site; every footer links to the rest of my work. The site also states more exactly what NarrateX does</li>            </ul>
         </div>
 
         <div class="cl-entry">

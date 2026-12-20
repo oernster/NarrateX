@@ -308,6 +308,19 @@ initialism from a word.
 - **Gains:** a scream in capitals is read as a scream.
 - **Costs:** an undotted initialism the engine reads badly is read badly.
 
+### Every dash is a pause; nothing reaches the voice that it cannot say
+
+An en dash, an em dash and a hyphen standing between spaces are all spoken as
+a pause. Invisible characters and a link's `https://` are removed before
+synthesis.
+
+- **Rather than:** passing a spaced hyphen through, which the voice engine
+  handed to its fallback phonemiser, which said nothing for it and warned on
+  every occurrence; spelling out a link's scheme letter by letter.
+- **Gains:** a dash sounds the same whichever one the author typed.
+- **Costs:** a minus sign written between spaces is heard as a pause; the
+  audio cache key moved on, so audio made earlier is synthesised again.
+
 ### Separator lines are not spoken
 
 A line of nothing but dashes, underscores or asterisks is never synthesised.
@@ -739,6 +752,18 @@ if one still needs something removed.
 - **Gains:** the Windows setup program fell from 480 MB to 287 MB.
 - **Costs:** a module the application starts to use must be taken off the
   list; the import check runs on Windows only.
+
+### The Flatpak ships compiled
+
+The Flatpak build compiles the application and every library it keeps to
+bytecode, after the trim.
+
+- **Rather than:** leaving compilation to the first import, which in a
+  read-only install happens again on every launch and repeats the libraries'
+  compile warnings each time.
+- **Gains:** startup imports measured at 3.2 seconds rather than 7.3.
+- **Costs:** a larger install, carrying the compiled files beside the
+  sources.
 
 ### A smaller payload, packed on every core
 

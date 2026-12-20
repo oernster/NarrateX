@@ -150,7 +150,10 @@ python generate_icons.py --check
 
 `--check` compares the tracked set against a fresh render and writes nothing, which is the same
 comparison [`tests/structural/test_icons_match_master.py`](tests/structural/test_icons_match_master.py)
-makes on every test run. Never hand-edit a derived frame: change the master and regenerate.
+makes on every test run. Both compare decoded pixels, every size of the `.ico` included, rather
+than file bytes: the bytes depend on the zlib Pillow was built with, so a byte comparison calls an
+up-to-date icon stale on a machine whose Pillow uses zlib-ng. Never hand-edit a derived frame:
+change the master and regenerate.
 
 ## Windows EXE builds
 
@@ -249,7 +252,10 @@ Two build paths are provided for Linux:
   the espeak-ng phonemizer and the spaCy model, so no system dependencies are
   required at run time. It ships its own managed Python runtime with pre-built
   wheels, so the startup Python-window guard detects the sandbox (via
-  `/.flatpak-info`) and stands down there. To uninstall and purge the Flatpak,
+  `/.flatpak-info`) and stands down there. The build compiles the application
+  and its libraries to bytecode after the trim, since the installed tree is
+  read-only and would otherwise be recompiled on every launch; see
+  [ARCHITECTURE.md](ARCHITECTURE.md). To uninstall and purge the Flatpak,
   use [`cleanup_flatpak.sh`](cleanup_flatpak.sh).
 - Native onedir bundle (PyInstaller): build with [`buildlinux.py`](buildlinux.py),
   producing `dist-pyinstaller/NarrateX/`.
