@@ -14,8 +14,11 @@ cache. Nothing you read leaves the device.
 
 > **Commercial licences available.** NarrateX is free and open source under GPL-3.0, with its interface
 > layer under LGPL-3.0. If those terms do not suit what you are building, such as a closed-source
-> product, a commercial licence can be bought from me separately. It covers my own code; PySide6 keeps
-> its own LGPL-3.0 licence. See [commercial licensing](https://ernster.dev/commercial-licensing.html).
+> product, a commercial licence can be bought from me separately. It covers my own code
+> only. NarrateX also uses libraries I cannot license to you, including PyMuPDF and EbookLib
+> (AGPL-3.0) and phonemizer and eSpeak NG (GPL-3.0). A closed-source product would have to replace
+> them or license them from their own authors. PySide6 keeps its own LGPL-3.0 licence. See
+> [commercial licensing](https://ernster.dev/commercial-licensing.html).
 
 ## Who it is for
 

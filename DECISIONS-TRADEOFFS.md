@@ -818,7 +818,9 @@ setup program's licence dialog says its text covers the setup program only.
 
 - **Rather than:** one licence for everything.
 - **Gains:** the interface can be reused under the terms Qt itself carries.
-- **Costs:** two licence files to keep straight.
+- **Costs:** two licence files to keep straight. The commercial licence cannot
+  cover the AGPL and GPL libraries NarrateX uses, so a closed-source product
+  has to replace them or license them from their authors.
 
 ### A website without dates, honest about the voices
 
